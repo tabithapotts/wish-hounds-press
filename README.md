@@ -244,10 +244,12 @@ Screenshots are in [`docs/testing/lighthouse/`](docs/testing/lighthouse/), named
 
 | Feature | What I did | Expected result | Result |
 | :---- | :---- | :---- | :---- |
-| Navigation | Clicked every link in the navigation bar on each page | Each link opens the right page | To test |
+| Navigation | Clicked every link in the navigation bar on each page | Each link opens the right page | Pass ([Book](docs/testing/manual/nav-book.png), [About](docs/testing/manual/nav-about.png), [Trade](docs/testing/manual/nav-trade.png), [Contact](docs/testing/manual/nav-contact.png)) |
+| Footer links | Clicked every link in the footer | Each link opens the right page, or the right section of it | Pass ([Book](docs/testing/manual/footer-book.png), [About](docs/testing/manual/footer-about.png), [Trade](docs/testing/manual/footer-trade.png), [Contact](docs/testing/manual/footer-contact.png), [Join the newsletter](docs/testing/manual/footer-newsletter.png)). Privacy: to test again, as the screenshot shows the top of the Contact page rather than the Privacy section |
+| Links in the page text | Clicked "trade page" on the Contact page and the newsletter link on the Book page | Each opens the right page or section | Pass ([trade page](docs/testing/manual/link-contact-to-trade.png), [newsletter](docs/testing/manual/link-book-to-newsletter.png)) |
 | Mobile menu | Opened the site at phone width and tapped the menu button | The links appear and work | To test |
-| Buy buttons | Clicked the paperback, ebook and audiobook buttons | Each opens the right retailer | To test |
-| Story pop-ups | Opened each of the six "Read a sample" pop-ups | The right story and audio appear | To test |
+| Buy buttons | Clicked the paperback, ebook and audiobook buttons | Each opens the right retailer | Pass ([paperback on IngramSpark](docs/testing/manual/buy-paperback-ingramspark.png), [ebook on Amazon](docs/testing/manual/buy-ebook-amazon.png), [audiobook on Audible](docs/testing/manual/buy-audiobook-audible.png)) |
+| Story pop-ups | Opened each of the six "Read a sample" pop-ups | The right story and audio appear | Pass ([Crow Girl](docs/testing/manual/popup-crow-girl.png), [The Edge](docs/testing/manual/popup-the-edge.png), [Hagstone](docs/testing/manual/popup-hagstone.png), [The Bells of London Town](docs/testing/manual/popup-the-bells-of-london-town.png), [The Djinn](docs/testing/manual/popup-the-djinn.png), [The Gift](docs/testing/manual/popup-the-gift.png)) |
 | Audio stops on close | Played a sample, then closed the pop-up | The audio stops | To test |
 | Trailer | Pressed play on the Crow Girl trailer | The video plays with on-screen words | To test |
 | Reviews slider | Clicked the arrows and dots | The reviews change; they never move on their own | To test |
@@ -255,6 +257,20 @@ Screenshots are in [`docs/testing/lighthouse/`](docs/testing/lighthouse/), named
 | Contact form, sent | Sent a real message on the live site | The thank-you page appears and the email arrives | To test |
 | Newsletter sign-up | Signed up on the live site | The sign-up email arrives | To test |
 | Responsive layout | Checked every page at desktop, tablet and phone widths | Nothing overlaps, is cut off or needs sideways scrolling | To test |
+
+Screenshots of each test are in [`docs/testing/manual/`](docs/testing/manual/). I tested the links on the live site on 2 December 2026.
+
+<details>
+<summary>Show the story pop-up screenshots</summary>
+
+<img src="docs/testing/manual/popup-crow-girl.png" alt="The Crow Girl pop-up with its audio player and opening text" width="400">
+<img src="docs/testing/manual/popup-the-edge.png" alt="The Edge pop-up with its audio player and opening text" width="400">
+<img src="docs/testing/manual/popup-hagstone.png" alt="The Hagstone pop-up with its audio player and opening text" width="400">
+<img src="docs/testing/manual/popup-the-bells-of-london-town.png" alt="The Bells of London Town pop-up with its audio player and opening text" width="400">
+<img src="docs/testing/manual/popup-the-djinn.png" alt="The Djinn pop-up with its audio player and opening text" width="400">
+<img src="docs/testing/manual/popup-the-gift.png" alt="The Gift pop-up with its audio player and opening text" width="400">
+
+</details>
 
 ## Bugs and errors
 
