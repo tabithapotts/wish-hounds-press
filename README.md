@@ -357,6 +357,7 @@ I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used th
 - Wrote the audio player code. Edited the original trailer, and later built the new trailer from my photographs.
 - Found and fixed HTML validator errors, and ran Lighthouse and validation checks.
 - Replaced the contact form script with a version that needs no JavaScript, at my teacher's request.
+- Simplified the navbar, the reviews carousel and the section divider at my request, going back to Bootstrap's own styles where possible.
 - Copied the planning issues onto my GitHub project board from my User Journey notes, and wrote about three-quarters of the commit messages.
 - Suggested a clearer layout for this README.
 
@@ -368,7 +369,7 @@ I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used th
 - Chose the house style: curly quotes, italic titles and "Potts'".
 - Made the design decisions in [Layout decisions](#layout-decisions), including the text panels after my teacher's feedback, the printer's flower divider, the simpler navigation and a reviews slider that doesn't move on its own.
 - Split trade and contact information into two pages because one page looked too busy, and chose a portrait frame for the trailer.
-- Simplified code that Claude had made overly complex, so the site uses less JavaScript. For example, I had Claude remove the contact form script, so the form now sends straight to Web3Forms and redirects to a thank-you page; I also replaced the navbar's calculated width with Bootstrap's standard right-aligned links, used Bootstrap's `carousel-dark` arrows and plain circle indicators instead of custom SVG arrows and crow feathers, and swapped the SVG thorny stem divider for a printer's flower.
+- Decided to simplify code that Claude had made overly complex, so the site uses less JavaScript and less custom CSS. For example, I had Claude remove the contact form script, so the form now sends straight to Web3Forms and redirects to a thank-you page. I also had Claude replace the navbar's calculated width with Bootstrap's standard right-aligned links, use Bootstrap's `carousel-dark` arrows and plain circle indicators instead of custom SVG arrows and crow feathers, and swap the SVG thorny stem divider for a printer's flower.
 
 ### Reflections
 
