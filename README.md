@@ -347,7 +347,7 @@ git clone https://github.com/tabithapotts/wish-hounds-press.git
 
 ## Declaration of AI use
 
-I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used them to create a prototype of the site from the brief I had already worked out, then edited it to reach the aesthetic and functionality I wanted. Some of the code was overly complex, so I simplified it to use less JavaScript.
+I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used them to create a prototype of the site from the brief I had already worked out, then edited it to reach the aesthetic and functionality I wanted. Some of the code was overly complex, so I had it simplified to use less JavaScript and less custom CSS.
 
 ### What Claude did
 
