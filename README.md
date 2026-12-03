@@ -188,6 +188,8 @@ The finished page changed in three places as I built it:
 - **[Web3Forms](https://web3forms.com/)** for the contact form and newsletter sign-up.
 - **Git, GitHub and GitHub Projects** for version control and planning.
 - **VS Code** for writing the code.
+- **[Canva](https://www.canva.com/)** for the logo, the six story title images, the Crow Girl trailer, and the colour palette and wireframes in this README. I took the screenshots myself on my laptop and phone.
+- **[Descript](https://www.descript.com/)** for cutting the audio samples from my audiobook.
 
 ## Testing
 
@@ -255,6 +257,8 @@ Screenshots are in [`docs/testing/lighthouse/`](docs/testing/lighthouse/), named
 </details>
 
 ### Manual testing
+
+I tested the links, forms and media by hand on the live site. For the layout I used [Am I Responsive?](https://ui.dev/amiresponsive), which shows a page at desktop, laptop, tablet and phone widths side by side, so I could check all four sizes at once.
 
 | Feature | What I did | Expected result | Result |
 | :---- | :---- | :---- | :---- |
