@@ -22,16 +22,17 @@ The site presents the imprint's first title, *A Book of Short Stories*, lets rea
 
 1. [Purpose](#purpose)
 2. [Who it is for](#who-it-is-for)
-3. [Features and user benefits](#features-and-user-benefits)
-4. [Screenshots](#screenshots)
-5. [Design](#design)
-6. [Technologies used](#technologies-used)
-7. [Testing](#testing)
-8. [Bugs and errors](#bugs-and-errors)
-9. [Deployment](#deployment)
-10. [Credits and attribution](#credits-and-attribution)
-11. [Declaration of AI use](#declaration-of-ai-use)
-12. [Planned future updates](#planned-future-updates)
+3. [User stories](#user-stories)
+4. [Features and user benefits](#features-and-user-benefits)
+5. [Screenshots](#screenshots)
+6. [Design](#design)
+7. [Technologies used](#technologies-used)
+8. [Testing](#testing)
+9. [Bugs and errors](#bugs-and-errors)
+10. [Deployment](#deployment)
+11. [Credits and attribution](#credits-and-attribution)
+12. [Declaration of AI use](#declaration-of-ai-use)
+13. [Planned future updates](#planned-future-updates)
 
 ## Purpose
 
@@ -51,6 +52,21 @@ The structure allows new titles to be added later, starting with the two books p
 | Bookshops | Trade information and contact details | Trade page, then Contact page |
 | Authors | Whether the imprint is open to submissions | Trade page |
 | Reviewers | Information about the book and a way to ask for a review copy | Book page, then Trade or Contact page |
+
+## User stories
+
+I wrote three user stories during planning, each with acceptance criteria and tasks. They are on GitHub as issues in my [planning repository](https://github.com/tabithapotts/project-planning-demo/issues), and are repeated in the build issues for the [Book page](https://github.com/tabithapotts/wish-hounds-press/issues/4) and the [Trade page](https://github.com/tabithapotts/wish-hounds-press/issues/10). All the build issues are on the [project board](https://github.com/users/tabithapotts/projects/1).
+
+| As a… | I want to… | So that I can… | How the site meets it |
+| :---- | :---- | :---- | :---- |
+| Reader | See a detailed book page with a synopsis, a sample, the cover and buying options | Decide whether to buy the book | The Book page has the cover, blurb and reviews, a sample and audio clip for every story, and buttons to buy the paperback, ebook or audiobook. The price is shown on each retailer's page |
+| Bookstore owner | See the price and trade details | Decide whether to stock the book and know how to order it | The Trade page lists the ISBN, format and size, page count, price and publication date, says the book is available through Gardners and Ingram, and links to the contact form for trade terms |
+| Author | Know whether the imprint accepts submissions, and how to submit | Have my book considered for publication | The Trade page says submissions are currently closed and that any opening will be announced in the newsletter |
+
+**What changed from the plan:**
+
+- **Bookstore owner:** I planned a downloadable trade information sheet (PDF). I left it out for now; bookshops ask for trade terms through the contact form instead.
+- **Author:** I planned a full submissions page with guidelines. As the imprint is not open to submissions yet, a short note on the Trade page is enough. A submissions form is listed in [Planned future updates](#planned-future-updates).
 
 ## Features and user benefits
 
@@ -318,7 +334,7 @@ git clone https://github.com/tabithapotts/wish-hounds-press.git
 ### Video and audio
 
 - **Crow Girl trailer:** made from my own crow photographs, set in EB Garamond, with my narration. Built by Claude at my request.
-- **Audio samples:** read by me, taken from the audiobook of *A Book of Short Stories* on Audible. As the audiobook is exclusive to Audible through ACX, excerpts on my own website must be verbatim and no longer than 5 minutes or 10% of the audiobook's length, whichever is longer. The samples total about 7 minutes.
+- **Audio samples:** read by me, taken from the audiobook of *A Book of Short Stories* on Audible. As the audiobook is exclusive to Audible through ACX, excerpts on my own website must be verbatim and no longer than 5 minutes or 10% of the audiobook's length, whichever is longer. The samples total about 7 minutes. All clips are copyrighted by Tabitha Potts and are not available for reuse, sampling or distribution.
 
 ### Text and reviews
 
@@ -327,13 +343,13 @@ git clone https://github.com/tabithapotts/wish-hounds-press.git
 
 ## Declaration of AI use
 
-I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used them to create a prototype of the site from the brief I had already worked out, then edited it to reach the aesthetic and functionality I wanted. Due to pressure of time I was not able to build the site step by step, as I had originally planned, but I am pleased with the result and plan to use it on my own site.
+I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used them to create a prototype of the site from the brief I had already worked out, then edited it to reach the aesthetic and functionality I wanted. 
 
 ### What Claude did
 
 - Built the first version of the pages and the stylesheet from my brief, wireframes and colour palette.
 - Converted the logo and story title plates to WebP, and copied the opening of each story from the print PDF into the pop-ups.
-- Drafted the first versions of the legend paragraph, the author bio and the privacy note, which I then checked.
+- Drafted the first versions of the legend paragraph, the author bio and the privacy note, which I then checked and rewrote.
 - Wrote the audio player code. Edited the original trailer, and later built the new trailer from my photographs.
 - Found and fixed HTML validator errors, and ran Lighthouse and validation checks.
 - Replaced the contact form script with a version that needs no JavaScript, at my teacher's request.
@@ -351,13 +367,12 @@ I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used th
 
 ### Reflections
 
-I was an early adopter of AI as I am very interested in technology, and have become very comfortable using it for routine tasks in spite of my reservations about it. Perhaps I have become too comfortable, as it has made site building so easy that I tend to focus on the aspects of it that interest me the most, such as look and feel, and am more reluctant to focus on the aspects I find challenging. AI has improved the speed at which I work and compensates in some of the areas where my skills are weaker. However, I will continue to work on improving those areas independently.
+I was an early adopter of AI as I am very interested in technology, and have become very comfortable using it for routine tasks in spite of my reservations about it. Perhaps I have become too comfortable, as it has made site building so easy that I tend to focus more on the aspects of it that interest me the most, such as look and feel. AI has improved the speed at which I work and compensates in some of the areas where my skills are weaker. However, I will continue to work on improving those areas independently.
 
 ## Planned future updates
 
 - A page for the Story Radio anthology, the imprint's second title.
 - A submission form with file attachments (a paid Web3Forms feature).
-- Correcting the lettering on the imprint logo.
 - Search and filter for the catalogue.
 - A blog and an events section.
 - Direct paperback sales through a hosted checkout, as a later phase.
