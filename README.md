@@ -368,7 +368,7 @@ I used Claude, in the Claude desktop app, and Claude Code, in VS Code. I used th
 - Chose the house style: curly quotes, italic titles and "Potts'".
 - Made the design decisions in [Layout decisions](#layout-decisions), including the text panels after my teacher's feedback, the printer's flower divider, the simpler navigation and a reviews slider that doesn't move on its own.
 - Split trade and contact information into two pages because one page looked too busy, and chose a portrait frame for the trailer.
-- Simplified code that Claude had made overly complex, so the site uses less JavaScript. For example, I removed the contact form script, so the form now sends straight to Web3Forms and redirects to a thank-you page; I also replaced the navbar's calculated width with Bootstrap's standard right-aligned links, used Bootstrap's `carousel-dark` arrows and plain circle indicators instead of custom SVG arrows and crow feathers, and swapped the SVG thorny stem divider for a printer's flower.
+- Simplified code that Claude had made overly complex, so the site uses less JavaScript. For example, I had Claude remove the contact form script, so the form now sends straight to Web3Forms and redirects to a thank-you page; I also replaced the navbar's calculated width with Bootstrap's standard right-aligned links, used Bootstrap's `carousel-dark` arrows and plain circle indicators instead of custom SVG arrows and crow feathers, and swapped the SVG thorny stem divider for a printer's flower.
 
 ### Reflections
 
