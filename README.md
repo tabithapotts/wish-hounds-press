@@ -240,25 +240,24 @@ Screenshots are in [`docs/testing/lighthouse/`](docs/testing/lighthouse/), named
 
 ### Manual testing
 
-<!-- TO DO before the presentation: test each row on the live site, then replace "To test" with "Pass" or describe what went wrong. -->
-
 | Feature | What I did | Expected result | Result |
 | :---- | :---- | :---- | :---- |
 | Navigation | Clicked every link in the navigation bar on each page | Each link opens the right page | Pass ([Book](docs/testing/manual/nav-book.png), [About](docs/testing/manual/nav-about.png), [Trade](docs/testing/manual/nav-trade.png), [Contact](docs/testing/manual/nav-contact.png)) |
-| Footer links | Clicked every link in the footer | Each link opens the right page, or the right section of it | Pass ([Book](docs/testing/manual/footer-book.png), [About](docs/testing/manual/footer-about.png), [Trade](docs/testing/manual/footer-trade.png), [Contact](docs/testing/manual/footer-contact.png), [Join the newsletter](docs/testing/manual/footer-newsletter.png)). Privacy: to test again, as the screenshot shows the top of the Contact page rather than the Privacy section |
+| Footer links | Clicked every link in the footer | Each link opens the right page, or the right section of it | Pass ([Book](docs/testing/manual/footer-book.png), [About](docs/testing/manual/footer-about.png), [Trade](docs/testing/manual/footer-trade.png), [Contact](docs/testing/manual/footer-contact.png), [Join the newsletter](docs/testing/manual/footer-newsletter.png), [Privacy](docs/testing/manual/footer-privacy.png)). The Privacy section is the last on the Contact page, so the browser scrolls to the bottom and shows it there rather than at the top of the screen |
 | Links in the page text | Clicked "trade page" on the Contact page and the newsletter link on the Book page | Each opens the right page or section | Pass ([trade page](docs/testing/manual/link-contact-to-trade.png), [newsletter](docs/testing/manual/link-book-to-newsletter.png)) |
-| Mobile menu | Opened the site at phone width and tapped the menu button | The links appear and work | To test |
+| Mobile menu | Opened the live site on my phone, tapped the menu button, then tapped each link | The links appear and each opens the right page | Pass ([menu open](docs/testing/manual/mobile-menu-open.png), [Book](docs/testing/manual/mobile-menu-book.png), [About](docs/testing/manual/mobile-menu-about.png), [Trade](docs/testing/manual/mobile-menu-trade.png), [Contact](docs/testing/manual/mobile-menu-contact.png)) |
 | Buy buttons | Clicked the paperback, ebook and audiobook buttons | Each opens the right retailer | Pass ([paperback on IngramSpark](docs/testing/manual/buy-paperback-ingramspark.png), [ebook on Amazon](docs/testing/manual/buy-ebook-amazon.png), [audiobook on Audible](docs/testing/manual/buy-audiobook-audible.png)) |
 | Story pop-ups | Opened each of the six "Read a sample" pop-ups | The right story and audio appear | Pass ([Crow Girl](docs/testing/manual/popup-crow-girl.png), [The Edge](docs/testing/manual/popup-the-edge.png), [Hagstone](docs/testing/manual/popup-hagstone.png), [The Bells of London Town](docs/testing/manual/popup-the-bells-of-london-town.png), [The Djinn](docs/testing/manual/popup-the-djinn.png), [The Gift](docs/testing/manual/popup-the-gift.png)) |
-| Audio stops on close | Played a sample, then closed the pop-up | The audio stops | To test |
-| Trailer | Pressed play on the Crow Girl trailer | The video plays with on-screen words | To test |
-| Reviews slider | Clicked the arrows and dots | The reviews change; they never move on their own | To test |
-| Contact form, empty | Pressed Send with the required fields empty | The browser asks me to fill them in | To test |
-| Contact form, sent | Sent a real message on the live site | The thank-you page appears and the email arrives | To test |
-| Newsletter sign-up | Signed up on the live site | The sign-up email arrives | To test |
-| Responsive layout | Checked every page at desktop, tablet and phone widths | Nothing overlaps, is cut off or needs sideways scrolling | To test |
+| Audio stops on close | Played a sample, then closed the pop-up | The audio stops | Pass (checked by ear, so there is no screenshot) |
+| Trailer | Pressed play on the Crow Girl trailer | The video plays with on-screen words | Pass ([start](docs/testing/manual/trailer-start.png), [on-screen words 1](docs/testing/manual/trailer-words-1.png), [on-screen words 2](docs/testing/manual/trailer-words-2.png)) |
+| Reviews slider | Clicked the arrows and dots, then left it alone for 10 seconds | The reviews change, the current dot is filled in, and they never move on their own | Pass ([screenshot of the third review](docs/testing/manual/slider.png)) |
+| Contact form, empty | Pressed Send with the required fields empty | The browser asks me to fill them in | Pass ([screenshot](docs/testing/manual/form-empty.png)) |
+| Contact form, sent | Sent a real message on the live site | The thank-you page appears and the email arrives | Thank-you page appears: Pass ([screenshot](docs/testing/manual/form-sent.png)). Email arrives: Pass ([the email on my phone](docs/testing/manual/form-email.png)) |
+| Newsletter, empty | Pressed Subscribe with the email field empty | The browser asks me to fill it in | Pass ([screenshot](docs/testing/manual/newsletter-empty.png)) |
+| Newsletter sign-up | Signed up on the live site | The thank-you page appears and the sign-up email arrives | Thank-you page appears: Pass ([screenshot](docs/testing/manual/newsletter-sent.png)). Email arrives: Pass (Gmail filed it under the Updates tab, not Primary) |
+| Responsive layout | Checked every page at desktop, laptop, tablet and phone widths with [Am I Responsive?](https://ui.dev/amiresponsive) | Nothing overlaps, is cut off or needs sideways scrolling | Book page: Pass ([top of page](docs/testing/manual/responsive-book-top.png), [trailer](docs/testing/manual/responsive-book-trailer.png), [story cards](docs/testing/manual/responsive-story-cards.png)). About, Trade and Contact: Pass ([About](docs/testing/manual/responsive-about.png), [Trade](docs/testing/manual/responsive-trade.png), [Contact](docs/testing/manual/responsive-contact.png)) |
 
-Screenshots of each test are in [`docs/testing/manual/`](docs/testing/manual/). I tested the links on the live site on 2 December 2026.
+Screenshots of each test are in [`docs/testing/manual/`](docs/testing/manual/). I tested the links on the live site on 2 December 2026, and the trailer, forms and responsive layout on 3 December 2026.
 
 <details>
 <summary>Show the story pop-up screenshots</summary>
@@ -284,6 +283,7 @@ All of these have been fixed. No known bugs remain.
 | Trailer cropped to a narrow strip | A landscape (16:9) frame cut off the portrait video | Changed the frame to 9:16 with a maximum height |
 | Trailer too large (14.6 MB) | Original video size | Resized to 720 x 1280. The remade trailer is 4.7 MB |
 | About page logo squashed on tablets | Between 768px and 991px the logo column was only about 240px wide, so the lettering ran into the heading | Moved the side-by-side layout from Bootstrap's `md` breakpoint (768px) to `lg` (992px) |
+| Footer not at the bottom of the thank-you page | The page has little content, so it ended before the bottom of the screen and left a strip of empty parchment below the footer | Added Bootstrap's `d-flex flex-column min-vh-100` to `<body>`, so the page is at least as tall as the screen, and `flex-grow-1` to `<main>`, so it fills the spare space and pushes the footer down |
 
 ## Deployment
 
