@@ -17,8 +17,8 @@ In VS Code, press Cmd + Shift + F and search for `TODO` to jump to each one.
 - [x] `index.html`: ebook and audiobook buttons link to Amazon UK with `?tag=mrstabithapot-21`. The paperback button links to IngramSpark
 - [x] Footer: Instagram and Facebook placeholders replaced with a "Join the newsletter" link to the sign-up box on the About page (all five pages)
 - [x] Web3Forms access key added to the contact and newsletter forms (the same key works locally and on the live site)
-- [ ] Send a test message from both forms on the live site and check the thank-you page appears
-- [ ] Footer "Privacy" link: test again on the live site and retake `docs/testing/manual/footer-privacy.png` showing the Privacy section, then update its row in the README's Manual testing table
+- [x] Send a test message from both forms on the live site and check the thank-you page appears (both pass; see the README's Manual testing table)
+- [x] Footer "Privacy" link: test again on the live site and retake `docs/testing/manual/footer-privacy.png` showing the Privacy section, then update its row in the README's Manual testing table
 - [x] `about.html`: newsletter form now uses Web3Forms (signups arrive by email; add them to the mailing list by hand). Change its `redirect` too when wishhoundspress.com goes live
 
 ## Files to add
@@ -45,6 +45,6 @@ In VS Code, press Cmd + Shift + F and search for `TODO` to jump to each one.
 
 - [x] Delete the old, unused image and video files
 - [x] Validate the HTML (validator.w3.org) and CSS (jigsaw.w3.org/css-validator)
-- [ ] Run Lighthouse in Chrome DevTools
-- [ ] Finish the README: screenshots, testing results, credits and the AI declaration in your own words
+- [x] Run Lighthouse (done with PageSpeed Insights on 22 November 2026; results in the README)
+- [x] Finish the README: screenshots, testing results, credits and the AI declaration in your own words
 - [ ] Commit in small steps with clear messages
